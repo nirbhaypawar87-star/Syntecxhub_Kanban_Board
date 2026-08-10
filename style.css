@@ -1,0 +1,243 @@
+/* =========================
+   General Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* =========================
+   Header
+========================= */
+
+.header {
+    text-align: center;
+    padding: 35px 20px;
+    background: #1f2937;
+    color: white;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    color: #d1d5db;
+}
+
+/* =========================
+   Main Container
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* =========================
+   Add Task
+========================= */
+
+.add-task {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.add-task input {
+    flex: 1;
+    padding: 14px 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.add-task input:focus {
+    border-color: #4f46e5;
+}
+
+.add-task button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-task button:hover {
+    background: #3730a3;
+}
+
+/* =========================
+   Kanban Board
+========================= */
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* =========================
+   Columns
+========================= */
+
+.column {
+    background: #e5e7eb;
+    border-radius: 12px;
+    padding: 18px;
+    min-height: 450px;
+    transition: 0.3s;
+}
+
+.column.drag-over {
+    background: #dbeafe;
+}
+
+/* =========================
+   Column Header
+========================= */
+
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.column-header h2 {
+    font-size: 20px;
+}
+
+.task-count {
+    background: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* =========================
+   Task List
+========================= */
+
+.task-list {
+    min-height: 350px;
+}
+
+/* =========================
+   Task Card
+========================= */
+
+.task-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    cursor: grab;
+    transition: 0.3s;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.task-card.dragging {
+    opacity: 0.5;
+}
+
+.task-text {
+    font-size: 16px;
+    margin-bottom: 12px;
+    word-break: break-word;
+}
+
+/* =========================
+   Delete Button
+========================= */
+
+.delete-btn {
+    border: none;
+    background: #ef4444;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    background: #1f2937;
+    color: #d1d5db;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 900px) {
+
+    .board {
+        grid-template-columns: 1fr;
+    }
+
+    .column {
+        min-height: 300px;
+    }
+
+    .task-list {
+        min-height: 180px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .add-task {
+        flex-direction: column;
+    }
+
+    .add-task button {
+        width: 100%;
+    }
+}

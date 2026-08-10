@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kanban Board</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>📋 Kanban Board</h1>
+        <p>Organize your tasks and boost your productivity</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Add Task Section -->
+        <section class="add-task">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Enter a new task..."
+            >
+
+            <button id="addTaskBtn">
+                + Add Task
+            </button>
+        </section>
+
+        <!-- Kanban Columns -->
+        <section class="board">
+
+            <!-- To Do -->
+            <div class="column" id="todo">
+                <div class="column-header">
+                    <h2>📝 To-Do</h2>
+                    <span class="task-count">0</span>
+                </div>
+
+                <div class="task-list" id="todoTasks">
+                    <!-- Tasks will appear here -->
+                </div>
+            </div>
+
+            <!-- Doing -->
+            <div class="column" id="doing">
+                <div class="column-header">
+                    <h2>⚡ Doing</h2>
+                    <span class="task-count">0</span>
+                </div>
+
+                <div class="task-list" id="doingTasks">
+                    <!-- Tasks will appear here -->
+                </div>
+            </div>
+
+            <!-- Done -->
+            <div class="column" id="done">
+                <div class="column-header">
+                    <h2>✅ Done</h2>
+                    <span class="task-count">0</span>
+                </div>
+
+                <div class="task-list" id="doneTasks">
+                    <!-- Tasks will appear here -->
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Syntecxhub Front-End Development Internship</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
